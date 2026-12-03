@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2f5d3a">
+  <meta name="description" content="Mudas à venda no Viveiro Árvores e Rios: espécies, tamanhos e preços.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://firestore.googleapis.com; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Viveiro Árvores e Rios · Mudas</title>
+  <link rel="stylesheet" href="vitrine.css">
+</head>
+<body>
+  <header class="cab">
+    <h1 id="nome">Viveiro Árvores e Rios</h1>
+    <p id="sub"></p>
+  </header>
+  <div class="busca">
+    <input id="q" type="search" placeholder="🔎  Buscar muda: ipê, jabuticaba…" autocomplete="off" aria-label="Buscar muda">
+    <div class="chips" id="chips" role="group" aria-label="Tamanho"></div>
+  </div>
+  <main>
+    <div class="conta" id="conta">Carregando as mudas…</div>
+    <div id="lista"></div>
+    <p class="rod">Foto e informações de cada espécie: em breve.</p>
+  </main>
+  <button class="pedido" id="pedido" hidden></button>
+  <script type="module" src="vitrine.js"></script>
+</body>
+</html>

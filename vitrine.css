@@ -1,0 +1,47 @@
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+:root { --verde: #2f5d3a; --verde2: #e8f0e6; --linha: #e3e7e1; }
+body { margin: 0; background: #f4f5f2; color: #1d1d1b; font-family: system-ui, "Segoe UI", Roboto, sans-serif; }
+.cab, .busca, main { max-width: 640px; margin: 0 auto; }
+.cab { background: var(--verde); color: #fff; padding: 24px 18px 18px; font-family: Georgia, "Times New Roman", serif; }
+.cab h1 { margin: 0; font-size: 26px; }
+.cab p { margin: 4px 0 0; font: 15px system-ui, sans-serif; opacity: .88; }
+.busca { position: sticky; top: 0; z-index: 2; background: #fff; padding: 12px 14px 8px; border-bottom: 1px solid #eee; }
+.busca input { width: 100%; height: 48px; border: 1.5px solid #cfd8cc; border-radius: 24px; padding: 0 16px; font-size: 16px; background: #f7f9f6; }
+.chips { display: flex; gap: 6px; overflow-x: auto; padding: 8px 0 2px; scrollbar-width: none; }
+.chips button { flex: none; font-size: 14px; font-weight: 700; padding: 8px 14px; border-radius: 18px; border: 1.5px solid #cfd8cc; color: var(--verde); background: #fff; }
+.chips button.on { background: var(--verde); color: #fff; border-color: var(--verde); }
+main { background: #fff; min-height: 70vh; padding-bottom: 110px; }
+.conta { font-size: 14px; color: #666; padding: 12px 16px 2px; }
+.card { margin: 10px 12px; border: 1px solid var(--linha); border-radius: 16px; overflow: hidden; }
+.card .t { display: flex; gap: 12px; padding: 12px 12px 8px; align-items: center; }
+.foto { width: 52px; height: 52px; border-radius: 12px; background: var(--verde2); display: grid; place-items: center; font-size: 26px; flex: none; }
+.card h2 { margin: 0; font: 700 19px Georgia, "Times New Roman", serif; }
+.card .c { font-style: italic; color: #666; font-size: 14px; font-family: Georgia, serif; }
+.tam { display: grid; grid-template-columns: 1fr auto auto; gap: 10px; align-items: center; padding: 10px 12px; border-top: 1px solid #f0f2ef; }
+.tam .q { font-size: 16px; font-weight: 700; }
+.tam .q small, .tam .p small { display: block; font-size: 12px; }
+.tam .q small { font-weight: 500; color: #777; }
+.tam .p { font-weight: 800; font-size: 17px; text-align: right; }
+.tam .p small { font-weight: 700; color: #2f7d3a; }
+.tam .p small.ult { color: #b35a00; }
+.mais { width: 44px; height: 44px; border-radius: 22px; border: 2px solid var(--verde); background: var(--verde); color: #fff; font-size: 22px; font-weight: 700; }
+.mais.n { background: #fff; color: var(--verde); font-size: 16px; }
+.vazio { text-align: center; color: #666; padding: 40px 20px; line-height: 1.5; }
+.rod { font-size: 13px; color: #888; text-align: center; padding: 16px; margin: 0; }
+.pedido { position: fixed; left: 50%; transform: translateX(-50%); bottom: 14px; width: calc(100% - 20px); max-width: 620px; border: 0; background: #25a244; color: #fff; border-radius: 18px; padding: 12px 18px; font: 700 17px system-ui, sans-serif; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 6px 16px rgba(0,0,0,.25); text-align: left; }
+.pedido[hidden] { display: none; }
+.pedido small { display: block; font-weight: 500; font-size: 13px; opacity: .9; }
+/* folha do pedido */
+.fundo { position: fixed; inset: 0; background: rgba(0,0,0,.4); z-index: 5; display: flex; align-items: flex-end; justify-content: center; }
+.folha { background: #fff; width: 100%; max-width: 640px; border-radius: 18px 18px 0 0; padding: 16px; max-height: 85vh; overflow: auto; }
+.folha h3 { margin: 0 0 8px; font: 700 20px Georgia, serif; }
+.item { display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: center; padding: 8px 0; border-bottom: 1px solid #eee; }
+.item small { display: block; color: #666; }
+.passo { display: flex; align-items: center; gap: 6px; }
+.passo button { width: 40px; height: 40px; border-radius: 20px; border: 2px solid var(--verde); background: #fff; color: var(--verde); font-size: 20px; font-weight: 700; }
+.passo b { min-width: 28px; text-align: center; }
+.acoes { display: grid; grid-template-columns: 1fr 2fr; gap: 8px; margin-top: 14px; }
+.acoes button { height: 52px; border-radius: 14px; border: 2px solid var(--verde); background: #fff; color: var(--verde); font-size: 16px; font-weight: 800; }
+.acoes .zap { background: #25a244; border-color: #25a244; color: #fff; }
+.acoes .zap:disabled { background: #8a8f88; border-color: #8a8f88; }
+.nota { font-size: 13px; color: #666; margin-top: 10px; }
